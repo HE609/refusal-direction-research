@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights & large files
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+model_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace
+.cache/
+
+# Logs
+*.log
+wandb/
+runs/
